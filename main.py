@@ -1,14 +1,13 @@
-# 2단계: 반복문과 전역 변수 사용
+# 1단계: 직접 문자열 더하기
+# 데이터: 피카츄, 라이츄, 파이리
+# 목표: <ul><li>피카츄</li><li>라이츄</li><li>파이리</li></ul>
 
-pokemons = ["피카츄", "라이츄", "파이리", "꼬부기"] # 데이터 리스트
 
-def create_list():
-    html_out = "<ul>"
+start_ul = "<ul>"
+end_ul = "</ul>"
+start_li = "<li>"
+end_li = "</li>"
 
-    for name in pokemons:
-        html_out = html_out + "<li>" + name + "</li>" # html_out = <ul><li>피카츄</li> 
+result = start_ul + start_li + "피카츄" + end_li + start_li + "라이츄" + end_li + start_li + "파이리" + end_li + end_ul
 
-    html_out = html_out + "</ul>" # html_out = <ul><li>피카츄</li> + </ul>
-    return html_out # <ul><li>피카츄</li></ul>
-
-print(create_list) # <ul><li>피카츄</li></ul><ul><li>라이츄</li></ul>
+print(result)
