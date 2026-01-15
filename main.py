@@ -2,6 +2,7 @@
 
 pokemons = ["피카츄", "라이츄", "파이리", "뮤"] # 데이터 리스트
 pokemons = ["피카츄", "라이츄", "파이리", "이상해씨"] # 데이터 리스트
+pokemons.append("꼬마돌")
 
 def create_list():
     html_out = "<ul>"
